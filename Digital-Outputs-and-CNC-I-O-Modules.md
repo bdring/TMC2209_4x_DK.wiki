@@ -24,6 +24,6 @@ The built in ones cannot be used as inputs, but the CNC I/O module pins can. The
 #define SPINDLE_TYPE            SpindleType::HUANYANG // default, check actual $Spindle/Type Setting
 #define VFD_RS485_TXD_PIN        GPIO_NUM_4
 #define VFD_RS485_RTS_PIN        GPIO_NUM_13
-#define VFD_RS485_RXD_PIN        GPIO_NUM_7
+#define VFD_RS485_RXD_PIN        GPIO_NUM_17
 ```
 
