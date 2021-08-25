@@ -13,3 +13,5 @@ Use this in you machine definition file
 #define SPINDLE_FORWARD_PIN     GPIO_NUM_13
 #define SPINDLE_REVERSE_PIN     GPIO_NUM_17
 ```
+
+Trim the pin that goes into the socket labeled 12. This feature is not used on this controller and hinders the boot process.
